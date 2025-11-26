@@ -1,0 +1,32 @@
+[
+    {
+        "post_id": "8053232370945325069",
+        "author": "Inconnu",
+        "alert": "📍 Activité à Douala (Littoral)",
+        "analysis": {
+            "locations": [
+                {
+                    "ville": "Douala",
+                    "region": "Littoral"
+                }
+            ],
+            "suspect_keywords": {
+                "mobilisation": {
+                    "count": 1,
+                    "score": 8
+                },
+                "meeting": {
+                    "count": 1,
+                    "score": 5
+                }
+            },
+            "risk_score": 13,
+            "is_fake_poll": false,
+            "poll_indicators": [],
+            "alerts": [
+                "📍 Activité à Douala (Littoral)"
+            ]
+        },
+        "timestamp": "2025-10-11T12:19:50.589308"
+    }
+]
